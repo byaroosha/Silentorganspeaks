@@ -101,3 +101,105 @@ General healthy-eating ideas, not personalized nutrition advice.
 
 #PlantBased #WorldKitchen #LiverFriendly #MASLD #FoodIsMedicine #SilentOrganSpeaks
 ```
+
+# Second set: six visual styles
+
+## 7. Magazine cover (`7-magazine-cover.jpg`)
+
+```text
+If my story were a magazine, this would be issue one. 📰
+
+Inside: a stage 3 diagnosis with no symptoms. A father's transplant. An organ with 500 jobs and no days off. A plant-based kitchen that travels through eight countries. And the one question I wish everyone would ask their doctor.
+
+No subscription needed. I tell it here for free, one post at a time.
+
+Which story do you want to read first? 👇
+
+My experience. Not medical advice.
+
+#MASH #PatientAdvocate #LiverHealth #PatientStory #SilentOrganSpeaks
+```
+
+## 8. The Liver Line (`8-liver-line.png`)
+
+```text
+Liver disease runs like a train line with no announcements. 🚇
+
+Healthy liver. MASLD, where fat builds up. MASH, where inflammation joins in. Fibrosis, where scarring starts. Cirrhosis, where the return trip gets much harder.
+
+Nobody calls out the stops. Most people ride for years without knowing which station they're at. I got off at fibrosis, because a test told me where I was.
+
+The good news is the green line. From the early stations, there's a way back.
+
+Ask your doctor which stop you're at.
+
+Educational, not medical advice.
+
+#MASLD #MASH #LiverFibrosis #LiverHealth #KnowYourRisk #SilentOrganSpeaks
+```
+
+## 9. Chalkboard (`9-chalkboard.png`)
+
+```text
+Class is in session. Today's lesson is one line long. 🧑‍🏫
+
+FIB-4 = (age × AST) ÷ (platelets × √ALT)
+
+You already know your age. The other three come from routine blood tests many of us have on file. The result estimates how likely it is that the liver has scarring. No new needle. Just arithmetic.
+
+Homework: ask your doctor to do the math, and to tell you what your number means for you.
+
+Educational, not medical advice. Your doctor interprets the result.
+
+#FIB4 #KnowYourNumbers #LiverHealth #MASLD #AskYourDoctor #SilentOrganSpeaks
+```
+
+## 10. Blackout poem (`10-blackout-poem.png`)
+
+```text
+A blackout poem, made from the kind of notes that fill a patient's chart. ✒️
+
+my liver
+said
+nothing
+for years.
+so
+I
+speak.
+
+Share it with someone who needs the reminder that silence isn't safety.
+
+#SilentOrganSpeaks #MASH #LiverHealth #BlackoutPoetry #PatientVoice
+```
+
+## 11. Missing poster (`11-missing-poster.png`)
+
+```text
+MISSING: my symptoms. Last seen: never. 📌
+
+Stage 3 fibrosis arrived without pain, without warning, without any of the signs I thought I'd get.
+
+If your symptoms are missing too, don't put up a poster and wait. Take a tab instead: ask about your liver at your next appointment.
+
+Who needs to see this? Send it to them.
+
+My experience. Not medical advice.
+
+#MASH #LiverFibrosis #SilentDisease #GetChecked #LiverHealth #SilentOrganSpeaks
+```
+
+## 12. Paint chips (`12-paint-chips.png`)
+
+```text
+The palette my liver likes. 🎨
+
+Beet, tomato, turmeric, chickpea, lentil, walnut. Avocado, edamame, kale, herbs, blueberry, eggplant.
+
+When I changed how I eat, I thought my plate would get duller. It got louder. Not restriction. Abundance.
+
+Which color is on your plate today? 👇
+
+General healthy-eating ideas, not personalized nutrition advice.
+
+#PlantBased #EatTheRainbow #LiverFriendly #MASLD #LivingWell #SilentOrganSpeaks
+```
