@@ -209,15 +209,17 @@ General healthy-eating ideas, not personalized nutrition advice.
 ```text
 "But where do you get your protein?" 🫘
 
-Every plant-based eater hears it. Here's my answer, in grams per cup cooked:
+Every plant-based eater hears it. Here's my answer, in grams per cup:
 
-Edamame 18 g · Lentils 18 g · Split peas 16 g · Black beans 15 g · Chickpeas 15 g · Green peas 9 g · Spinach 5 g · Broccoli 4 g
+Beans (cooked): Lentils 18 g · Edamame 18 g · Black beans 15 g · Chickpeas 15 g
+Vegetables (cooked): Green peas 9 g · Sweet corn 5 g · Spinach 5 g · Broccoli 4 g
+Fruits (raw): Guava 4 g · Avocado 3 g · Blackberries 2 g · Orange 2 g
 
-A cup of lentils has about as much protein as three eggs, plus fiber, which eggs don't have at all.
+Beans do the heavy lifting. A cup of lentils has about as much protein as three eggs, plus fiber, which eggs don't have at all. Vegetables and fruit add up across the day.
 
 Save this for the next time someone asks. 🔖
 
-Approximate values per 1 cup cooked, from USDA FoodData Central. General healthy-eating ideas, not personalized nutrition advice.
+Approximate values per 1 cup, from USDA FoodData Central. General healthy-eating ideas, not personalized nutrition advice.
 
 #PlantBasedProtein #PlantBased #Lentils #LiverFriendly #MASLD #SilentOrganSpeaks
 ```
