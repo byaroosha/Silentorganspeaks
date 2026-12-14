@@ -203,3 +203,21 @@ General healthy-eating ideas, not personalized nutrition advice.
 
 #PlantBased #EatTheRainbow #LiverFriendly #MASLD #LivingWell #SilentOrganSpeaks
 ```
+
+## 13. Protein dots (`13-protein-dots.png`)
+
+```text
+"But where do you get your protein?" 🫘
+
+Every plant-based eater hears it. Here's my answer, one dot per gram, per cup cooked:
+
+Edamame 18 g · Lentils 18 g · Split peas 16 g · Black beans 15 g · Chickpeas 15 g · Green peas 9 g · Spinach 5 g · Broccoli 4 g
+
+A cup of lentils has about as much protein as three eggs, plus fiber, which eggs don't have at all.
+
+Save this for the next time someone asks. 🔖
+
+Approximate values per 1 cup cooked, from USDA FoodData Central. General healthy-eating ideas, not personalized nutrition advice.
+
+#PlantBasedProtein #PlantBased #Lentils #LiverFriendly #MASLD #SilentOrganSpeaks
+```
