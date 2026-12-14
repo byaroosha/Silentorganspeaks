@@ -204,12 +204,12 @@ General healthy-eating ideas, not personalized nutrition advice.
 #PlantBased #EatTheRainbow #LiverFriendly #MASLD #LivingWell #SilentOrganSpeaks
 ```
 
-## 13. Protein dots (`13-protein-dots.png`)
+## 13. Protein in plants (`13-protein-in-plants.png`)
 
 ```text
 "But where do you get your protein?" 🫘
 
-Every plant-based eater hears it. Here's my answer, one dot per gram, per cup cooked:
+Every plant-based eater hears it. Here's my answer, in grams per cup cooked:
 
 Edamame 18 g · Lentils 18 g · Split peas 16 g · Black beans 15 g · Chickpeas 15 g · Green peas 9 g · Spinach 5 g · Broccoli 4 g
 
